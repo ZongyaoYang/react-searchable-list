@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice@gmail.com"
+    },
+    {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob@company.com"
+    },
+    {
+        "id": 3,
+        "name": "Charlie Zhang",
+        "email": "charlie@gmail.com"
+    },
+    {
+        "id": 4,
+        "name": "Diana Lee",
+        "email": "diana@school.edu"
+    }
+]
